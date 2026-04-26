@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dados (NÃO commitar CSVs grandes nem o banco)
+data/raw/*.csv
+data/processed/*.db
+data/interim/
+
+# Segredos
+.env
+
+# VSCode
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
